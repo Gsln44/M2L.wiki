@@ -8,6 +8,6 @@ Pour les développeurs : Il reste à faire le jeu d'essai ainsi qu'à effectuer 
 Pour les réseaux : Ils ont fait une note pour les dev's pour nous expliquer à quoi sert sql lite,  commencer un comparatif de SGBD.
 
 
-**************Difficultés rencontrés : **************
+**Difficultés rencontrés:**
 
 Développeurs : Ils ont rencontrés des difficultés sur la compréhension du terme de "jeu d'essai".

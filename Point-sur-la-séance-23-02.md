@@ -4,7 +4,7 @@ Réseaux:
 
 Devs:
 
-**Travaux effectués: **Création base de donnée sur serveur test
+**Travaux effectués:** Création base de donnée sur serveur test
 
 **Travaux en cours:** Migration SQLITE à POSTGREQL
 
